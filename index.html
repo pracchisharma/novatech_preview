@@ -478,18 +478,27 @@ header[itemtype*="WPHeader"] {
 }
 
 /* === HEADER 1440 CONTAINER === */
+/* Unified 1440px container alignment across Header, all Home sections, Footer & Copyright */
+.elementor-28 .elementor-element.elementor-element-f3580b1 {
+    padding: 10px 20px !important;
+}
+
 .elementor-28 .elementor-element.elementor-element-1d90cf3 {
     max-width: 1440px !important;
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
-    padding-left: 10px !important;
-    padding-right: 10px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
     box-sizing: border-box;
 }
 
+.elementor-28 .elementor-element.elementor-element-8312348 .elementor-widget-container {
+    margin-left: 0 !important;
+}
+
 .elementor-28 .elementor-element.elementor-element-3f125aa {
-    max-width: 1440px !important;
+    max-width: 1480px !important;
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
@@ -502,6 +511,67 @@ header[itemtype*="WPHeader"] {
     .elementor-28 .elementor-element.elementor-element-3f125aa {
         justify-content: space-between !important;
     }
+}
+
+.elementor-11 > .e-con-boxed,
+.elementor-278 > .e-con-boxed {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    box-sizing: border-box;
+}
+
+.elementor-11 > .e-con-boxed > .e-con-inner,
+.elementor-278 > .e-con-boxed > .e-con-inner {
+    max-width: 1440px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.elementor-11 .elementor-element.elementor-element-66ce2fd,
+.elementor-11 .elementor-element.elementor-element-caa23fd {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.nt-copyright-bar {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+}
+
+.nt-copyright-inner {
+    max-width: 1440px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+/* Right-align Meet our Team button inside 96% Client Retention card */
+.elementor-element-8fb3b9d {
+    margin-left: auto !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+}
+
+.elementor-element-cec5891 {
+    margin-left: auto !important;
+}
+
+.elementor-element-cec5891 .elementor-button-wrapper {
+    text-align: right !important;
+}
+
+/* Make Email Our Architects clickable card link clean */
+.elementor-element-e0e3f33 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.elementor-element-e0e3f33 a:hover {
+    color: #007F7B;
+    text-decoration: underline;
 }
 </style>
 <link rel="icon" href="./wp-content/uploads/2026/12/imagesnewLogo.png" />
@@ -1266,7 +1336,7 @@ Live Infrastructure Monitoring
 						</div>
 				</div>
 		<div class="elementor-element elementor-element-8fb3b9d e-con-full e-flex e-con e-child" data-id="8fb3b9d" data-element_type="container" data-e-type="container">
-				<div class="elementor-element elementor-element-cec5891 elementor-widget elementor-widget-button" data-id="cec5891" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-element elementor-element-cec5891 elementor-align-right elementor-widget elementor-widget-button" data-id="cec5891" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 										<a class="elementor-button elementor-button-link elementor-size-sm" href="#">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Meet our Team</span>
@@ -1375,19 +1445,19 @@ Live Infrastructure Monitoring
 							<div class="elementor-icon-box-wrapper">
 
 						<div class="elementor-icon-box-icon">
-				<span  class="elementor-icon">
-				<svg aria-hidden="true" class="e-font-icon-svg e-fas-envelope-open" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M512 464c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V200.724a48 48 0 0 1 18.387-37.776c24.913-19.529 45.501-35.365 164.2-121.511C199.412 29.17 232.797-.347 256 .003c23.198-.354 56.596 29.172 73.413 41.433 118.687 86.137 139.303 101.995 164.2 121.512A48 48 0 0 1 512 200.724V464zm-65.666-196.605c-2.563-3.728-7.7-4.595-11.339-1.907-22.845 16.873-55.462 40.705-105.582 77.079-16.825 12.266-50.21 41.781-73.413 41.43-23.211.344-56.559-29.143-73.413-41.43-50.114-36.37-82.734-60.204-105.582-77.079-3.639-2.688-8.776-1.821-11.339 1.907l-9.072 13.196a7.998 7.998 0 0 0 1.839 10.967c22.887 16.899 55.454 40.69 105.303 76.868 20.274 14.781 56.524 47.813 92.264 47.573 35.724.242 71.961-32.771 92.263-47.573 49.85-36.179 82.418-59.97 105.303-76.868a7.998 7.998 0 0 0 1.839-10.967l-9.071-13.196z"></path></svg>				</span>
+				<a href="mailto:hello@novatechsolutions.example" class="elementor-icon" tabindex="-1" aria-label="Email Our Architects">
+				<svg aria-hidden="true" class="e-font-icon-svg e-fas-envelope-open" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M512 464c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V200.724a48 48 0 0 1 18.387-37.776c24.913-19.529 45.501-35.365 164.2-121.511C199.412 29.17 232.797-.347 256 .003c23.198-.354 56.596 29.172 73.413 41.433 118.687 86.137 139.303 101.995 164.2 121.512A48 48 0 0 1 512 200.724V464zm-65.666-196.605c-2.563-3.728-7.7-4.595-11.339-1.907-22.845 16.873-55.462 40.705-105.582 77.079-16.825 12.266-50.21 41.781-73.413 41.43-23.211.344-56.559-29.143-73.413-41.43-50.114-36.37-82.734-60.204-105.582-77.079-3.639-2.688-8.776-1.821-11.339 1.907l-9.072 13.196a7.998 7.998 0 0 0 1.839 10.967c22.887 16.899 55.454 40.69 105.303 76.868 20.274 14.781 56.524 47.813 92.264 47.573 35.724.242 71.961-32.771 92.263-47.573 49.85-36.179 82.418-59.97 105.303-76.868a7.998 7.998 0 0 0 1.839-10.967l-9.071-13.196z"></path></svg>				</a>
 			</div>
 			
 						<div class="elementor-icon-box-content">
 
 									<h3 class="elementor-icon-box-title">
-						<span  >
-							Email Our Architects						</span>
+						<a href="mailto:hello@novatechsolutions.example" >
+							Email Our Architects						</a>
 					</h3>
 				
 									<p class="elementor-icon-box-description">
-						hello@novatechsolutions.example					</p>
+						<a href="mailto:hello@novatechsolutions.example" style="color: inherit;text-decoration: none">hello@novatechsolutions.example</a>					</p>
 				
 			</div>
 			
@@ -1421,7 +1491,7 @@ Live Infrastructure Monitoring
 				<div class="elementor-element elementor-element-52ff548 elementor-widget__width-initial contactform elementor-widget elementor-widget-wp-widget-frm_show_form" data-id="52ff548" data-element_type="widget" data-e-type="widget" data-widget_type="wp-widget-frm_show_form.default">
 				<div class="elementor-widget-container">
 					<div class="frm_form_widget"><h5>Request a Free Consultation</h5><div class="frm_forms  with_frm_style frm_style_formidable-style" id="frm_form_2_container" data-token="15d06bc6a19efeb3bad86c6a22e67585">
-<form enctype="multipart/form-data" method="post" class="frm-show-form " id="form_contact-form2" data-frm-error-config="{&quot;includeAlertRole&quot;:false,&quot;focusFirstError&quot;:false,&quot;focusErrorSummary&quot;:true}" data-token="15d06bc6a19efeb3bad86c6a22e67585">
+<form enctype="multipart/form-data" method="post" class="frm-show-form  frm_js_validate " id="form_contact-form2" data-frm-error-config="{&quot;includeAlertRole&quot;:false,&quot;focusFirstError&quot;:false,&quot;focusErrorSummary&quot;:true}" data-token="15d06bc6a19efeb3bad86c6a22e67585">
 <div class="frm_form_fields ">
 <fieldset>
 <legend class="frm_screen_reader">Contact form</legend>
@@ -1484,9 +1554,9 @@ Live Infrastructure Monitoring
 </div>
 	<input type="hidden" name="item_key" value="" />
 			<div id="frm_field_16_container">
-			<label for="field_zajzt" >
+			<label for="field_nbyhg" >
 				If you are human, leave this field blank.			</label>
-			<input  id="field_zajzt" type="text" class="frm_form_field form-field frm_verify" name="item_meta[16]" value=""  />
+			<input  id="field_nbyhg" type="text" class="frm_form_field form-field frm_verify" name="item_meta[16]" value=""  />
 		</div>
 		<input name="frm_state" type="hidden" value="YcGyl8LkHD8JtqeHqQ2q7yBNx3Z4C+R0TwO/x4FjeFQ=" /></div>
 </fieldset>
@@ -1592,7 +1662,7 @@ Live Infrastructure Monitoring
 				<div class="elementor-element elementor-element-ad67e95 newletterForm elementor-widget-mobile__width-initial elementor-widget elementor-widget-wp-widget-frm_show_form" data-id="ad67e95" data-element_type="widget" data-e-type="widget" data-widget_type="wp-widget-frm_show_form.default">
 				<div class="elementor-widget-container">
 					<div class="frm_form_widget"><div class="frm_forms  with_frm_style frm_style_formidable-style" id="frm_form_3_container" data-token="15d06bc6a19efeb3bad86c6a22e67585">
-<form enctype="multipart/form-data" method="post" class="frm-show-form " id="form_newsletter" data-frm-error-config="{&quot;includeAlertRole&quot;:false,&quot;focusFirstError&quot;:false,&quot;focusErrorSummary&quot;:true}" data-token="15d06bc6a19efeb3bad86c6a22e67585">
+<form enctype="multipart/form-data" method="post" class="frm-show-form  frm_js_validate " id="form_newsletter" data-frm-error-config="{&quot;includeAlertRole&quot;:false,&quot;focusFirstError&quot;:false,&quot;focusErrorSummary&quot;:true}" data-token="15d06bc6a19efeb3bad86c6a22e67585">
 <div class="frm_form_fields ">
 <fieldset>
 <legend class="frm_screen_reader">Newsletter</legend>
@@ -1621,9 +1691,9 @@ Live Infrastructure Monitoring
 </div>
 	<input type="hidden" name="item_key" value="" />
 			<div id="frm_field_17_container">
-			<label for="field_5n7ow" >
+			<label for="field_so36f" >
 				If you are human, leave this field blank.			</label>
-			<input  id="field_5n7ow" type="text" class="frm_form_field form-field frm_verify" name="item_meta[17]" value=""  />
+			<input  id="field_so36f" type="text" class="frm_form_field form-field frm_verify" name="item_meta[17]" value=""  />
 		</div>
 		<input name="frm_state" type="hidden" value="YcGyl8LkHD8JtqeHqQ2q7ztsyl8npVH0SZkbFs5l1Ws=" /></div>
 </fieldset>
@@ -1828,6 +1898,36 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 			
 <script>
 (function () {
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  function clearFieldError(container) {
+    if (!container) return;
+    container.classList.remove('frm_blank_field');
+    var existing = container.querySelector('.frm_error');
+    if (existing) existing.remove();
+    var ctrl = container.querySelector('input, textarea, select');
+    if (ctrl) {
+      ctrl.setAttribute('aria-invalid', 'false');
+      ctrl.style.borderColor = '';
+    }
+  }
+
+  function showFieldError(container, ctrl, msg) {
+    clearFieldError(container);
+    if (!container) return;
+    container.classList.add('frm_blank_field');
+    if (ctrl) {
+      ctrl.setAttribute('aria-invalid', 'true');
+      ctrl.style.borderColor = '#d92d20';
+    }
+    var err = document.createElement('div');
+    err.className = 'frm_error';
+    err.setAttribute('role', 'alert');
+    err.style.cssText = 'color:#d92d20;font-size:12.5px;font-weight:500;margin-top:5px;';
+    err.textContent = msg;
+    container.appendChild(err);
+  }
+
   function showPreviewMessage(form, text) {
     var parent = form.parentElement || form;
     var existing = parent.querySelector('.static-form-notice');
@@ -1839,12 +1939,65 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     box.textContent = text;
     form.insertAdjacentElement('afterend', box);
   }
+
+  function validateForm(form) {
+    var firstBad = null;
+    var parent = form.parentElement || form;
+    var oldNotice = parent.querySelector('.static-form-notice');
+    if (oldNotice) oldNotice.remove();
+
+    var isNewsletter = form.id === 'form_newsletter';
+    var controls = form.querySelectorAll('input:not([type="hidden"]), textarea, select');
+    for (var i = 0; i < controls.length; i++) {
+      var ctrl = controls[i];
+      if (ctrl.classList.contains('frm_verify')) continue;
+      var container = ctrl.closest('.frm_form_field') || ctrl.parentElement;
+      clearFieldError(container);
+
+      var val = (ctrl.value || '').trim();
+      var isReq = isNewsletter || ctrl.getAttribute('aria-required') === 'true' || (container && container.classList.contains('frm_required_field'));
+      var reqMsg = ctrl.getAttribute('data-reqmsg') || 'This field cannot be blank.';
+      var invMsg = ctrl.getAttribute('data-invmsg') || 'Please enter a valid value.';
+
+      if (isReq && val === '') {
+        showFieldError(container, ctrl, reqMsg);
+        if (!firstBad) firstBad = ctrl;
+        continue;
+      }
+
+      if (val !== '' && ctrl.type === 'email' && !emailRe.test(val)) {
+        showFieldError(container, ctrl, invMsg);
+        if (!firstBad) firstBad = ctrl;
+        continue;
+      }
+
+      if (val !== '' && ctrl.type === 'number' && !/^[0-9]+(\.[0-9]+)?$/.test(val)) {
+        showFieldError(container, ctrl, invMsg);
+        if (!firstBad) firstBad = ctrl;
+      }
+    }
+
+    if (firstBad) {
+      firstBad.focus();
+      return false;
+    }
+    return true;
+  }
+
+  document.addEventListener('input', function (e) {
+    var ctrl = e.target;
+    if (!ctrl || !ctrl.closest) return;
+    var form = ctrl.closest('#form_contact-form2, #form_newsletter');
+    if (!form) return;
+    clearFieldError(ctrl.closest('.frm_form_field'));
+  }, true);
+
   document.addEventListener('submit', function (e) {
     var form = e.target;
     if (!form || !form.matches || !form.matches('#form_contact-form2, #form_newsletter')) return;
     e.preventDefault();
     e.stopImmediatePropagation();
-    if (typeof form.reportValidity === 'function' && !form.reportValidity()) return;
+    if (!validateForm(form)) return;
     var isNewsletter = form.id === 'form_newsletter';
     showPreviewMessage(
       form,
@@ -1853,6 +2006,12 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
         : 'Thank you! Your consultation request has been captured (static preview — connect a form endpoint to receive emails).'
     );
     form.reset();
+    var clearAll = function () {
+      var fields = form.querySelectorAll('.frm_form_field');
+      for (var k = 0; k < fields.length; k++) clearFieldError(fields[k]);
+    };
+    clearAll();
+    setTimeout(clearAll, 20);
   }, true);
 })();
 </script>
