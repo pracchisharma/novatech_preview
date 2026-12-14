@@ -275,6 +275,40 @@ body {
     white-space: nowrap;
 }
 
+/* Reduce excessive whitespace between Featured Capabilities and Full Service Catalog */
+.elementor-element-e3e35dc {
+    padding-bottom: 50px !important;
+}
+
+.elementor-element-caa23fd {
+    padding-top: 50px !important;
+}
+
+/* Dynamic Copyright Bar below Footer */
+.nt-copyright-bar {
+    display: block !important;
+    width: 100% !important;
+    background: #04152B !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 18px 20px !important;
+    box-sizing: border-box;
+}
+
+.nt-copyright-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.nt-copyright-text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-family: "Montserrat", sans-serif;
+    font-size: 13.5px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
 @media (max-width: 1024px) {
     .hero-telemetry {
         position: static !important;
@@ -296,24 +330,34 @@ body {
         color: #5FE0DC !important;
     }
 
-    .newletterForm .frm_fields_container {
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-}
-
-@media (max-width: 767px) {
-    .newletterForm .frm_fields_container {
-        flex-direction: column !important;
-        align-items: stretch !important;
-        gap: 12px !important;
-    }
-
-    .newletterForm .frm_form_field,
-    .newletterForm .frm_submit {
+    .newletterForm {
         width: 100% !important;
         max-width: 100% !important;
-        flex: none !important;
+    }
+
+    .newletterForm form,
+    .newletterForm .elementor-form-fields-wrapper,
+    .newletterForm .frm_fields_container {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    .newletterForm #frm_field_14_container,
+    .newletterForm .frm_form_field.frm_first {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        width: auto !important;
+        margin: 0 !important;
+    }
+
+    .newletterForm #frm_field_13_container,
+    .newletterForm .frm_submit {
+        flex: 0 0 auto !important;
+        width: auto !important;
         margin: 0 !important;
     }
 
@@ -321,17 +365,90 @@ body {
     .newletterForm input[type="text"],
     .newletterForm .elementor-field {
         width: 100% !important;
-        height: 52px !important;
-        padding: 0 22px !important;
-        font-size: 16px !important;
+        height: 46px !important;
+        padding: 0 16px !important;
+        font-size: 14px !important;
     }
 
     .newletterForm button,
     .newletterForm input[type="submit"],
     .newletterForm .elementor-button {
-        width: 100% !important;
-        min-width: 0 !important;
-        height: 52px !important;
+        width: auto !important;
+        min-width: 115px !important;
+        height: 46px !important;
+        padding: 0 22px !important;
+        font-size: 15px !important;
+        white-space: nowrap !important;
+    }
+}
+
+@media (max-width: 767px) {
+    /* Mobile Hero image: 20px top padding, remove 20px left padding for alignment */
+    .elementor-element-4528329 {
+        padding-top: 20px !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    /* Reduce vertical gap between Featured Capabilities and Full Service Catalog on mobile */
+    .elementor-element-e3e35dc {
+        padding-bottom: 32px !important;
+    }
+
+    .elementor-element-caa23fd {
+        padding-top: 32px !important;
+    }
+
+    .newletterForm input[type="email"],
+    .newletterForm input[type="text"],
+    .newletterForm .elementor-field {
+        padding: 0 14px !important;
+        font-size: 13.5px !important;
+    }
+
+    .newletterForm button,
+    .newletterForm input[type="submit"],
+    .newletterForm .elementor-button {
+        min-width: 96px !important;
+        padding: 0 18px !important;
+    }
+}
+
+/* === FIXED HEADER & TOP PADDING === */
+header#masthead,
+header[itemtype*="WPHeader"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 18px rgba(6, 31, 63, 0.1) !important;
+}
+
+.elementor-element-98bf2f8 {
+    padding-top: var(--site-header-h, 128px) !important;
+}
+
+.elementor-element-98bf2f8 > .e-con-inner {
+    padding-top: 100px !important;
+}
+
+#feature,
+#about,
+#contactUs,
+#content {
+    scroll-margin-top: calc(var(--site-header-h, 128px) + 12px);
+}
+
+@media (max-width: 767px) {
+    .elementor-element-98bf2f8 {
+        padding-top: var(--site-header-h, 110px) !important;
+    }
+
+    .elementor-element-98bf2f8 > .e-con-inner {
+        padding-top: 100px !important;
     }
 }
 </style>
@@ -363,7 +480,7 @@ class="hfeed site" id="page">
 				</div>
 		<div class="elementor-element elementor-element-3f125aa e-con-full e-flex e-con e-parent" data-id="3f125aa" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-9ba44cd elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="9ba44cd" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-																<a href="./">
+																<a href="#">
 							<img alt="" class="attachment-full size-full wp-image-75" height="249" src="./wp-content/uploads/2026/12/imagesnewLogo.png" width="576">								</a>
 															</div>
 				<div class="elementor-element elementor-element-48ee3e7 hfe-nav-menu__align-center elementor-widget__width-initial hfe-nav-menu__breakpoint-mobile elementor-widget-tablet__width-initial elementor-widget-mobile__width-initial hfe-submenu-icon-arrow hfe-submenu-animation-none hfe-link-redirect-child elementor-widget elementor-widget-navigation-menu" data-id="48ee3e7" data-element_type="widget" data-e-type="widget" data-settings="{&quot;padding_horizontal_menu_item&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;padding_horizontal_menu_item_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_horizontal_menu_item_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_vertical_menu_item&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:15,&quot;sizes&quot;:[]},&quot;padding_vertical_menu_item_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_vertical_menu_item_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_space_between&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_space_between_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_space_between_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_row_space&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_row_space_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;menu_row_space_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;dropdown_border_radius&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true},&quot;dropdown_border_radius_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true},&quot;dropdown_border_radius_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true},&quot;width_dropdown_item&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;220&quot;,&quot;sizes&quot;:[]},&quot;width_dropdown_item_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;width_dropdown_item_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_horizontal_dropdown_item&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_horizontal_dropdown_item_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_horizontal_dropdown_item_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_vertical_dropdown_item&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:15,&quot;sizes&quot;:[]},&quot;padding_vertical_dropdown_item_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding_vertical_dropdown_item_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;distance_from_menu&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;distance_from_menu_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;distance_from_menu_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_size&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_size_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_size_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_width&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_width_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_width_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_radius&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_radius_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;toggle_border_radius_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;padding&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true},&quot;padding_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true},&quot;padding_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;top&quot;:&quot;&quot;,&quot;right&quot;:&quot;&quot;,&quot;bottom&quot;:&quot;&quot;,&quot;left&quot;:&quot;&quot;,&quot;isLinked&quot;:true}}" data-widget_type="navigation-menu.default">
@@ -430,7 +547,7 @@ class="post-11 page type-page status-publish ast-article-single" id="post-11" it
 				<div class="elementor-element elementor-element-6caaaa8 elementor-widget__width-inherit elementor-widget elementor-widget-text-editor" data-id="6caaaa8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									NovaTech Solutions pairs 24×7 proactive infrastructure support, zero-trust cybersecurity, and custom software engineering under one accountable partner.								</div>
 				<div class="elementor-element elementor-element-53ff793 elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="53ff793" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-										<a class="elementor-button elementor-button-link elementor-size-sm" href="#">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="#contactUs">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg>			</span>
@@ -762,7 +879,7 @@ Live Infrastructure Monitoring
 				</div>
 		<div class="elementor-element elementor-element-9c4b274 e-con-full e-flex e-con e-child" data-id="9c4b274" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-586c086 elementor-widget__width-initial elementor-widget-tablet__width-initial elementor-widget elementor-widget-heading" data-id="586c086" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-					<h2 class="elementor-heading-title elementor-size-default">Everything your technology needs, managed by <span class="seaGreen">one expert team.</span> teams.</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Everything your technology needs, managed by <span class="seaGreen">one expert team.</span></h2>				</div>
 				<div class="elementor-element elementor-element-da3d35b elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor" data-id="da3d35b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Filter our dynamic service directory by discipline, or select any card to inspect full deliverables and SLA commitments.</p>								</div>
 				<div class="elementor-element elementor-element-737b05a e-n-tabs-mobile elementor-widget elementor-widget-n-tabs" data-id="737b05a" data-element_type="widget" data-e-type="widget" data-settings="{&quot;horizontal_scroll&quot;:&quot;disable&quot;}" data-widget_type="nested-tabs.default">
@@ -1115,7 +1232,7 @@ Live Infrastructure Monitoring
 <hr class="e-e628dd1-f0a683e e-divider-base" data-interaction-id="e628dd1" />
 				</div>
 				<div class="elementor-element elementor-element-864cdb7 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="864cdb7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-					<h2 class="elementor-heading-title elementor-size-default">The technology partner that works as  <span class="seaGreen">hard as you do.</span> teams.</h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">The technology partner that works as  <span class="seaGreen">hard as you do.</span></h2>				</div>
 				<div class="elementor-element elementor-element-ab5c691 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="ab5c691" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									Founded by systems engineers and software architects, NovaTech bridges the gap between day-to-day IT reliability and long-term digital modernization. We document everything, assign dedicated lead engineers, and measure success by fewer tickets—not more billable hours.								</div>
 		<div class="elementor-element elementor-element-2d08922 e-con-full e-flex e-con e-child" data-id="2d08922" data-element_type="container" data-e-type="container">
@@ -1218,7 +1335,7 @@ Live Infrastructure Monitoring
 					</h3>
 				
 									<p class="elementor-icon-box-description">
-						mailto="hello@novatechsolutions.example"					</p>
+						hello@novatechsolutions.example					</p>
 				
 			</div>
 			
@@ -1263,7 +1380,7 @@ Live Infrastructure Monitoring
 <input type="hidden" name="frm_hide_fields_2" id="frm_hide_fields_2" value="" />
 <input type="hidden" name="form_key" value="contact-form2" />
 <input type="hidden" name="item_meta[0]" value="" />
-<input type="hidden" id="frm_submit_entry_2" name="frm_submit_entry_2" value="ed4d1da0e2" /><input type="hidden" name="_wp_http_referer" value="/wordpress/" /><div id="frm_field_7_container" class="frm_form_field form-field  frm_required_field frm_top_container 12 frm6 frm_first">
+<input type="hidden" id="frm_submit_entry_2" name="frm_submit_entry_2" value="6d2062ca01" /><input type="hidden" name="_wp_http_referer" value="/wordpress/" /><div id="frm_field_7_container" class="frm_form_field form-field  frm_required_field frm_top_container 12 frm6 frm_first">
 	<label for="field_3u76r" id="field_3u76r_label" class="frm_primary_label">Full Name 
 		<span class="frm_required" aria-hidden="true">*</span>
 	</label>
@@ -1315,9 +1432,9 @@ Live Infrastructure Monitoring
 </div>
 	<input type="hidden" name="item_key" value="" />
 			<div id="frm_field_16_container">
-			<label for="field_329gp" >
+			<label for="field_rtgtt" >
 				If you are human, leave this field blank.			</label>
-			<input  id="field_329gp" type="text" class="frm_form_field form-field frm_verify" name="item_meta[16]" value=""  />
+			<input  id="field_rtgtt" type="text" class="frm_form_field form-field frm_verify" name="item_meta[16]" value=""  />
 		</div>
 		<input name="frm_state" type="hidden" value="YcGyl8LkHD8JtqeHqQ2q7yBNx3Z4C+R0TwO/x4FjeFQ=" /></div>
 </fieldset>
@@ -1368,7 +1485,7 @@ Live Infrastructure Monitoring
 				</div>
 		<div class="elementor-element elementor-element-363f6ed e-con-full sectionM e-flex e-con e-child" data-id="363f6ed" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-79986a1 elementor-widget elementor-widget-button" data-id="79986a1" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-										<a class="elementor-button elementor-button-link elementor-size-sm" href="#">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="#contactUs">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
 				<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg>			</span>
@@ -1377,7 +1494,7 @@ Live Infrastructure Monitoring
 					</a>
 								</div>
 				<div class="elementor-element elementor-element-a860219 elementor-widget elementor-widget-button" data-id="a860219" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-										<a class="elementor-button elementor-button-link elementor-size-sm" href="#">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="#feature">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Review Flagship Plans</span>
 					</span>
@@ -1434,7 +1551,7 @@ Live Infrastructure Monitoring
 <input type="hidden" name="frm_hide_fields_3" id="frm_hide_fields_3" value="" />
 <input type="hidden" name="form_key" value="newsletter" />
 <input type="hidden" name="item_meta[0]" value="" />
-<input type="hidden" id="frm_submit_entry_3" name="frm_submit_entry_3" value="ed4d1da0e2" /><input type="hidden" name="_wp_http_referer" value="/wordpress/" /><div id="frm_field_14_container" class="frm_form_field form-field  frm_top_container frm6 frm_first">
+<input type="hidden" id="frm_submit_entry_3" name="frm_submit_entry_3" value="6d2062ca01" /><input type="hidden" name="_wp_http_referer" value="/wordpress/" /><div id="frm_field_14_container" class="frm_form_field form-field  frm_top_container frm6 frm_first">
 	<label for="field_7t2e2" id="field_7t2e2_label" class="frm_primary_label">
 		<span class="frm_required" aria-hidden="true"></span>
 	</label>
@@ -1452,9 +1569,9 @@ Live Infrastructure Monitoring
 </div>
 	<input type="hidden" name="item_key" value="" />
 			<div id="frm_field_17_container">
-			<label for="field_a6353" >
+			<label for="field_3t9tn" >
 				If you are human, leave this field blank.			</label>
-			<input  id="field_a6353" type="text" class="frm_form_field form-field frm_verify" name="item_meta[17]" value=""  />
+			<input  id="field_3t9tn" type="text" class="frm_form_field form-field frm_verify" name="item_meta[17]" value=""  />
 		</div>
 		<input name="frm_state" type="hidden" value="YcGyl8LkHD8JtqeHqQ2q7ztsyl8npVH0SZkbFs5l1Ws=" /></div>
 </fieldset>
@@ -1471,7 +1588,9 @@ Live Infrastructure Monitoring
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-fd222e1 e-con-full e-flex e-con e-child" data-id="fd222e1" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-7610ce7 elementor-widget elementor-widget-image" data-id="7610ce7" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img alt="" class="attachment-large size-large wp-image-75" height="249" src="./wp-content/uploads/2026/12/imagesnewLogo.png" width="576">															</div>
+																<a href="#">
+							<img alt="" class="attachment-large size-large wp-image-75" height="249" src="./wp-content/uploads/2026/12/imagesnewLogo.png" width="576">								</a>
+															</div>
 				<div class="elementor-element elementor-element-81334a3 elementor-widget elementor-widget-text-editor" data-id="81334a3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									Full-service Managed IT, Cybersecurity, Cloud Infrastructure, and Custom Software partner helping organizations run securely without downtime.								</div>
 				</div>
@@ -1517,6 +1636,10 @@ Live Infrastructure Monitoring
 New Haven, CT 06510								</div>
 				</div>
 					</div>
+				</div>
+		<div class="elementor-element elementor-element-ntcopy01 e-con-full nt-copyright-bar e-flex e-con e-parent" data-id="ntcopy01" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ntcopy02 elementor-widget elementor-widget-html" data-id="ntcopy02" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<div class="nt-copyright-inner"><p class="nt-copyright-text">&copy; <span class="nt-copyright-year">2026</span> NovaTech Solutions. All rights reserved.</p></div>				</div>
 				</div>
 				</div>
 		</div>		</footer>
@@ -1578,14 +1701,14 @@ jQuery.uiBackCompat = true;
 </script>
 <script id="jquery-ui-core-js" src="./wp-includes/js/jquery/ui/core.min.js"></script>
 <script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.3","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"./wp-content\/plugins\/elementor\/assets\/","ajaxurl":"./wp-admin\/admin-ajax.php","uploadUrl":"./wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"55d24af469","atomicFormsSendForm":"82784edc4e"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":11,"title":"Prachi%20website","excerpt":"","featuredImage":false}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.3","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"./wp-content\/plugins\/elementor\/assets\/","ajaxurl":"./wp-admin\/admin-ajax.php","uploadUrl":"./wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"5e20828e24","atomicFormsSendForm":"d74435d41d"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":11,"title":"Prachi%20website","excerpt":"","featuredImage":false}};
 //# sourceURL=elementor-frontend-js-before
 </script>
 <script id="elementor-frontend-js" src="./wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
 <script id="swiper-js" src="./wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js"></script>
 <script id="hfe-frontend-js-js" src="./wp-content/plugins/header-footer-elementor/inc/js/frontend.js"></script>
 <script id="formidable-js-extra">
-var frm_js = {"ajax_url":"./wp-admin/admin-ajax.php","images_url":"./wp-content/plugins/formidable/images","loading":"Loading\u2026","remove":"Remove","offset":"4","nonce":"b1916cb709","id":"ID","no_results":"No results match","file_spam":"That file looks like Spam.","calc_error":"There is an error in the calculation in the field with key","empty_fields":"Please complete the preceding required fields before uploading a file.","focus_first_error":"1","include_alert_role":"1","include_resend_email":""};
+var frm_js = {"ajax_url":"./wp-admin/admin-ajax.php","images_url":"./wp-content/plugins/formidable/images","loading":"Loading\u2026","remove":"Remove","offset":"4","nonce":"553489605d","id":"ID","no_results":"No results match","file_spam":"That file looks like Spam.","calc_error":"There is an error in the calculation in the field with key","empty_fields":"Please complete the preceding required fields before uploading a file.","focus_first_error":"1","include_alert_role":"1","include_resend_email":""};
 //# sourceURL=formidable-js-extra
 </script>
 <script id="formidable-js" src="./wp-content/plugins/formidable/js/frm.min.js"></script>
@@ -1600,7 +1723,50 @@ var frm_js = {"ajax_url":"./wp-admin/admin-ajax.php","images_url":"./wp-content/
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
 //# sourceURL=./wp-includes/js/wp-emoji-loader.min.js
 </script>
-	
+		<script id="novatech-smooth-scroll-and-year">
+		(function () {
+			function syncHeaderHeight() {
+				var hdr = document.querySelector('header#masthead, header[role="banner"], .elementor-location-header');
+				if (hdr) {
+					var h = Math.ceil(hdr.getBoundingClientRect().height);
+					if (h > 0) {
+						document.documentElement.style.setProperty('--site-header-h', h + 'px');
+					}
+				}
+			}
+
+			syncHeaderHeight();
+			window.addEventListener('load', syncHeaderHeight);
+			window.addEventListener('resize', syncHeaderHeight);
+
+			var yearEl = document.querySelectorAll('.nt-copyright-year');
+			var currentYear = String(new Date().getFullYear());
+			for (var i = 0; i < yearEl.length; i++) {
+				yearEl[i].textContent = currentYear;
+			}
+
+			document.addEventListener('click', function (e) {
+				var link = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+				if (!link) return;
+				var href = link.getAttribute('href');
+				if (!href) return;
+
+				if (href === '#') {
+					e.preventDefault();
+					window.scrollTo({ top: 0, behavior: 'smooth' });
+					return;
+				}
+
+				var targetId = href.slice(1);
+				var target = document.getElementById(targetId);
+				if (target) {
+					e.preventDefault();
+					target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				}
+			});
+		})();
+		</script>
+			
 <script>
 (function () {
   function showPreviewMessage(form, text) {
